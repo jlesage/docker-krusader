@@ -40,7 +40,7 @@ RUN xx-verify \
     /tmp/qt6ct-install/usr/lib/qt6/plugins/styles/libqt6ct-style.so
 
 # Pull base image.
-FROM jlesage/baseimage-gui:alpine-3.24-v4.15.1
+FROM jlesage/baseimage-gui:alpine-3.24-v4.15.2
 
 ARG KRUSADER_VERSION
 ARG DOCKER_IMAGE_VERSION
